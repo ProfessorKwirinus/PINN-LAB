@@ -1,0 +1,46 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.godot/
+.DS_Store
+*.blend1
+data/
+.env
+.env.*
+*.log
+.idea/
+.vscode/
+*.bak
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Godot
+.godot/
+.import/
+
+# IDE
+.idea/
+.vscode/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Temporary files
+*.tmp
+*.log

@@ -1,0 +1,66 @@
+{
+  "projectile": {
+    "scenarios": 32,
+    "hybrid_median": 0.006333244642535202,
+    "taylor_median": 0.568642104962719,
+    "improved_cases": 32,
+    "hybrid_maximum": 0.04921440597698944,
+    "taylor_maximum": 1.260650388293024
+  },
+  "oscillator": {
+    "scenarios": 48,
+    "hybrid_median": 0.0034748886643235083,
+    "taylor_median": 0.13088668650115198,
+    "improved_cases": 48,
+    "hybrid_maximum": 0.07300520489628874,
+    "taylor_maximum": 2.4401699451287757
+  },
+  "pendulum": {
+    "scenarios": 32,
+    "hybrid_median": 0.004750682472236112,
+    "taylor_median": 0.2075514769349458,
+    "improved_cases": 32,
+    "hybrid_maximum": 0.09886863144492576,
+    "taylor_maximum": 2.1959872283142503
+  },
+  "heat": {
+    "scenarios": 32,
+    "hybrid_median": 0.0025092680153765805,
+    "taylor_median": 0.21046944183765953,
+    "improved_cases": 32,
+    "hybrid_maximum": 0.034063959066532284,
+    "taylor_maximum": 1.9175192412516795
+  },
+  "drag": {
+    "scenarios": 48,
+    "hybrid_median": 0.0011110875633965943,
+    "taylor_median": 0.0007073881920465221,
+    "improved_cases": 10,
+    "hybrid_maximum": 0.006376734043402289,
+    "taylor_maximum": 0.013282964578280551
+  },
+  "circuit": {
+    "scenarios": 48,
+    "hybrid_median": 0.0037564885951257344,
+    "taylor_median": 0.18353096776619982,
+    "improved_cases": 48,
+    "hybrid_maximum": 0.04458128416238329,
+    "taylor_maximum": 0.6651443795668349
+  },
+  "wave": {
+    "scenarios": 24,
+    "hybrid_median": 0.0004104602898374326,
+    "taylor_median": 0.25654551889577326,
+    "improved_cases": 24,
+    "hybrid_maximum": 0.00951067778826171,
+    "taylor_maximum": 8.937980730855017
+  },
+  "orbit": {
+    "scenarios": 32,
+    "hybrid_median": 0.0012130546581733638,
+    "taylor_median": 0.00602818210368092,
+    "improved_cases": 31,
+    "hybrid_maximum": 0.09108322398562153,
+    "taylor_maximum": 0.2978308354102355
+  }
+}

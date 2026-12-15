@@ -1,0 +1,3149 @@
+{
+  "dataset": {
+    "record": "len1_cond1_3_first_601.csv",
+    "source": "https://raw.githubusercontent.com/EnzeXu/Damped_Pendulum_Dataset/main/cleaned_data/len1_cond1_3.csv",
+    "source_blob": "8d588ff89a3807484e85d4ce29005bfbdeb8e4c2",
+    "sha256": "8eb1af8af7337cda218427d356b5dac8521eb1973cd309ad2e0a5cdd608c3e8c",
+    "rows": 601,
+    "origin": "first 601 published samples; original source blob and verified transport checksum recorded; one recording only"
+  },
+  "settings": {
+    "length_m": 0.236,
+    "start_s": 0.0,
+    "end_s": 6.0,
+    "mode": "gap",
+    "fraction_requested": 0.2,
+    "epochs": 1000,
+    "seed": 17,
+    "physics_weight": 1.0,
+    "lr": 0.002,
+    "collocation": 256
+  },
+  "counts": {
+    "train": 120,
+    "test": 481
+  },
+  "improvement_vs_calibrated_pct": -296.61665945152765,
+  "baseline_optimizer_success": true,
+  "protocol_version": "v7.1-soft-IC-parity",
+  "baseline_fitted_initial": [
+    -1.0562053409154302,
+    0.8791872270443435
+  ],
+  "measured_initial": [
+    -0.971,
+    0.785
+  ],
+  "metrics": [
+    {
+      "method": "Small-angle formula",
+      "rmse_rad": 0.9111759514,
+      "mae_rad": 0.7483913044,
+      "max_abs_rad": 1.8545674342,
+      "omega_rmse_rad_s": 5.4685787942,
+      "common_residual_rms_rad_s2": 3.4614927258,
+      "fit_s": 0.0,
+      "evaluate_s": 6.6931e-05,
+      "b_s_inv": null,
+      "c_per_rad": null
+    },
+    {
+      "method": "Ideal ODE",
+      "rmse_rad": 0.1861085821,
+      "mae_rad": 0.1450576993,
+      "max_abs_rad": 0.4338675886,
+      "omega_rmse_rad_s": 1.2517101108,
+      "common_residual_rms_rad_s2": 0.0171067773,
+      "fit_s": 0.0,
+      "evaluate_s": 0.034934339,
+      "b_s_inv": 0.0,
+      "c_per_rad": 0.0
+    },
+    {
+      "method": "Calibrated ODE",
+      "rmse_rad": 0.0836332468,
+      "mae_rad": 0.071098234,
+      "max_abs_rad": 0.1635071281,
+      "omega_rmse_rad_s": 0.7210305819,
+      "common_residual_rms_rad_s2": 0.0184423733,
+      "fit_s": 4.815012369,
+      "evaluate_s": 0.03076396,
+      "b_s_inv": 2.711245973e-31,
+      "c_per_rad": 1.05029232e-34
+    },
+    {
+      "method": "PCHIP",
+      "rmse_rad": 0.8031504848,
+      "mae_rad": 0.6827426123,
+      "max_abs_rad": 1.5639960825,
+      "omega_rmse_rad_s": 4.153790785,
+      "common_residual_rms_rad_s2": 15.9100756809,
+      "fit_s": 0.000500203,
+      "evaluate_s": 0.000127352,
+      "b_s_inv": null,
+      "c_per_rad": null
+    },
+    {
+      "method": "Data-only NN",
+      "rmse_rad": 0.9241248957,
+      "mae_rad": 0.7156580463,
+      "max_abs_rad": 2.464860147,
+      "omega_rmse_rad_s": 8.4824225034,
+      "common_residual_rms_rad_s2": 183.5552368213,
+      "fit_s": 3.180468134,
+      "evaluate_s": 0.002485415,
+      "b_s_inv": null,
+      "c_per_rad": null
+    },
+    {
+      "method": "PINN",
+      "rmse_rad": 0.3317033895,
+      "mae_rad": 0.286798414,
+      "max_abs_rad": 0.595728306,
+      "omega_rmse_rad_s": 2.1136670761,
+      "common_residual_rms_rad_s2": 3.2476540838,
+      "fit_s": 9.94854026,
+      "evaluate_s": 0.004075908,
+      "b_s_inv": 0.0701091456,
+      "c_per_rad": 0.0086019376
+    }
+  ],
+  "history": {
+    "Data-only NN": [
+      {
+        "step": 1,
+        "data": 0.46259414190101894,
+        "initial": 0.9354148748064527,
+        "physics": null,
+        "total": 1.3980090167074717,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 6,
+        "data": 0.5712313929859889,
+        "initial": 0.14830376038969023,
+        "physics": null,
+        "total": 0.7195351533756791,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 12,
+        "data": 0.5813312747551207,
+        "initial": 0.008727235423416614,
+        "physics": null,
+        "total": 0.5900585101785373,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 18,
+        "data": 0.4394415769298052,
+        "initial": 0.0028002003201471116,
+        "physics": null,
+        "total": 0.4422417772499523,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 24,
+        "data": 0.3102032264187099,
+        "initial": 0.035614458409010785,
+        "physics": null,
+        "total": 0.3458176848277207,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 30,
+        "data": 0.26388453786035815,
+        "initial": 0.01969322037808301,
+        "physics": null,
+        "total": 0.28357775823844117,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 36,
+        "data": 0.2452886431143275,
+        "initial": 0.00015326584239218436,
+        "physics": null,
+        "total": 0.2454419089567197,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 42,
+        "data": 0.20708142711353375,
+        "initial": 0.005068875737391409,
+        "physics": null,
+        "total": 0.21215030285092515,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 48,
+        "data": 0.1842581050910755,
+        "initial": 0.008158415361198058,
+        "physics": null,
+        "total": 0.19241652045227356,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 54,
+        "data": 0.1810046528799431,
+        "initial": 0.000846249151805969,
+        "physics": null,
+        "total": 0.18185090203174908,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 60,
+        "data": 0.1712284368873003,
+        "initial": 0.0039032332482330906,
+        "physics": null,
+        "total": 0.17513167013553338,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 66,
+        "data": 0.1666927069804279,
+        "initial": 0.002263495555706078,
+        "physics": null,
+        "total": 0.16895620253613397,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 72,
+        "data": 0.1616489632552817,
+        "initial": 0.0012888441057146182,
+        "physics": null,
+        "total": 0.1629378073609963,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 78,
+        "data": 0.15447480474529926,
+        "initial": 0.002257577463768339,
+        "physics": null,
+        "total": 0.1567323822090676,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 84,
+        "data": 0.14889696636738747,
+        "initial": 0.0010922393183255025,
+        "physics": null,
+        "total": 0.14998920568571297,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 90,
+        "data": 0.14109839445819836,
+        "initial": 0.0017982832729457907,
+        "physics": null,
+        "total": 0.14289667773114414,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 96,
+        "data": 0.13427071844743838,
+        "initial": 0.0011828023733617067,
+        "physics": null,
+        "total": 0.1354535208208001,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 102,
+        "data": 0.12621785279225134,
+        "initial": 0.001323465678686129,
+        "physics": null,
+        "total": 0.12754131847093747,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 108,
+        "data": 0.11813790278426645,
+        "initial": 0.0010040705748708982,
+        "physics": null,
+        "total": 0.11914197335913734,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 114,
+        "data": 0.10930619486635426,
+        "initial": 0.0009443549666488605,
+        "physics": null,
+        "total": 0.11025054983300313,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 120,
+        "data": 0.10020009304267055,
+        "initial": 0.0007211940040951239,
+        "physics": null,
+        "total": 0.10092128704676567,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 126,
+        "data": 0.09057472543918346,
+        "initial": 0.0006520086392114346,
+        "physics": null,
+        "total": 0.09122673407839489,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 132,
+        "data": 0.08076882390444948,
+        "initial": 0.000482821206522725,
+        "physics": null,
+        "total": 0.0812516451109722,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 138,
+        "data": 0.07069709648041554,
+        "initial": 0.00041682310619855557,
+        "physics": null,
+        "total": 0.0711139195866141,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 144,
+        "data": 0.060657645970198626,
+        "initial": 0.000309915715072771,
+        "physics": null,
+        "total": 0.0609675616852714,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 150,
+        "data": 0.05076883938727302,
+        "initial": 0.00024457880514853916,
+        "physics": null,
+        "total": 0.05101341819242156,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 156,
+        "data": 0.04131290782900678,
+        "initial": 0.00018943391156200806,
+        "physics": null,
+        "total": 0.04150234174056879,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 162,
+        "data": 0.03258685774906863,
+        "initial": 0.0001331775155763209,
+        "physics": null,
+        "total": 0.03272003526464495,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 168,
+        "data": 0.024857601948926226,
+        "initial": 9.083252440904181e-05,
+        "physics": null,
+        "total": 0.02494843447333527,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 174,
+        "data": 0.018356132400170103,
+        "initial": 6.0901897087699744e-05,
+        "physics": null,
+        "total": 0.018417034297257804,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 180,
+        "data": 0.01322151467483116,
+        "initial": 3.804007451157815e-05,
+        "physics": null,
+        "total": 0.013259554749342739,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 186,
+        "data": 0.009428516794824924,
+        "initial": 0.00011178863747629959,
+        "physics": null,
+        "total": 0.009540305432301223,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 192,
+        "data": 0.0071797410416992065,
+        "initial": 0.0009234877683965954,
+        "physics": null,
+        "total": 0.008103228810095802,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 198,
+        "data": 0.005826931390948658,
+        "initial": 0.0018298636274110816,
+        "physics": null,
+        "total": 0.007656795018359739,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 204,
+        "data": 0.004910628459550418,
+        "initial": 0.0010663271380442225,
+        "physics": null,
+        "total": 0.00597695559759464,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 210,
+        "data": 0.004264440497082076,
+        "initial": 1.1057145824556322e-06,
+        "physics": null,
+        "total": 0.004265546211664531,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 216,
+        "data": 0.0038284918990046223,
+        "initial": 0.0002981395185719648,
+        "physics": null,
+        "total": 0.004126631417576587,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 222,
+        "data": 0.0034926001736049167,
+        "initial": 0.00022355649626977609,
+        "physics": null,
+        "total": 0.0037161566698746926,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 228,
+        "data": 0.0032041309454944127,
+        "initial": 3.851058181477499e-05,
+        "physics": null,
+        "total": 0.0032426415273091877,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 234,
+        "data": 0.0029461500141680077,
+        "initial": 1.3657240451564636e-07,
+        "physics": null,
+        "total": 0.0029462865865725234,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 240,
+        "data": 0.002713925828199564,
+        "initial": 6.893468007659586e-06,
+        "physics": null,
+        "total": 0.0027208192962072234,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 246,
+        "data": 0.002506133509769693,
+        "initial": 8.718021106191991e-06,
+        "physics": null,
+        "total": 0.0025148515308758847,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 252,
+        "data": 0.0023214653661460397,
+        "initial": 5.927056606123761e-06,
+        "physics": null,
+        "total": 0.0023273924227521633,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 258,
+        "data": 0.0021578603818619303,
+        "initial": 2.9252151777844515e-06,
+        "physics": null,
+        "total": 0.0021607855970397147,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 264,
+        "data": 0.0020128197939605877,
+        "initial": 9.488707324597051e-07,
+        "physics": null,
+        "total": 0.0020137686646930475,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 270,
+        "data": 0.00188385658014161,
+        "initial": 1.0437853560509481e-07,
+        "physics": null,
+        "total": 0.0018839609586772151,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 276,
+        "data": 0.001768795081978512,
+        "initial": 2.3777651148883536e-07,
+        "physics": null,
+        "total": 0.001769032858490001,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 282,
+        "data": 0.0016658170055961921,
+        "initial": 7.135298715940231e-07,
+        "physics": null,
+        "total": 0.001666530535467786,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 288,
+        "data": 0.001573396701440015,
+        "initial": 6.335981562164676e-07,
+        "physics": null,
+        "total": 0.0015740302995962314,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 294,
+        "data": 0.0014901368104046997,
+        "initial": 1.3820480419670799e-07,
+        "physics": null,
+        "total": 0.0014902750152088963,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 300,
+        "data": 0.0014146553702659808,
+        "initial": 1.1550365109779034e-10,
+        "physics": null,
+        "total": 0.0014146554857696319,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 306,
+        "data": 0.001345733098422457,
+        "initial": 7.310090765248496e-09,
+        "physics": null,
+        "total": 0.0013457404085132224,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 312,
+        "data": 0.0012826149457479156,
+        "initial": 1.3627462959623568e-07,
+        "physics": null,
+        "total": 0.0012827512203775118,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 318,
+        "data": 0.0012248001189848726,
+        "initial": 1.0418655000068414e-07,
+        "physics": null,
+        "total": 0.0012249043055348732,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 324,
+        "data": 0.0011715158937236425,
+        "initial": 5.3323405778769775e-08,
+        "physics": null,
+        "total": 0.0011715692171294213,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 330,
+        "data": 0.0011220379974773227,
+        "initial": 1.2275799273790407e-07,
+        "physics": null,
+        "total": 0.0011221607554700607,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 336,
+        "data": 0.0010760999707677859,
+        "initial": 1.2577473937864867e-07,
+        "physics": null,
+        "total": 0.0010762257455071646,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 342,
+        "data": 0.0010332230885864676,
+        "initial": 1.3534489473326775e-07,
+        "physics": null,
+        "total": 0.0010333584334812009,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 348,
+        "data": 0.0009930365585907903,
+        "initial": 1.775621394409967e-07,
+        "physics": null,
+        "total": 0.0009932141207302312,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 354,
+        "data": 0.000955317312877334,
+        "initial": 1.840082782238372e-07,
+        "physics": null,
+        "total": 0.0009555013211555579,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 360,
+        "data": 0.0009197520321064208,
+        "initial": 2.1920431300141617e-07,
+        "physics": null,
+        "total": 0.0009199712364194222,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 366,
+        "data": 0.0008861716029767347,
+        "initial": 2.3909614267584033e-07,
+        "physics": null,
+        "total": 0.0008864106991194105,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 372,
+        "data": 0.000854376672224746,
+        "initial": 2.6003351455378614e-07,
+        "physics": null,
+        "total": 0.0008546367057392998,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 378,
+        "data": 0.0008242015560006831,
+        "initial": 2.897487313725375e-07,
+        "physics": null,
+        "total": 0.0008244913047320557,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 384,
+        "data": 0.0007955270559739829,
+        "initial": 3.1105639265543057e-07,
+        "physics": null,
+        "total": 0.0007958381123666383,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 390,
+        "data": 0.0007682285757267003,
+        "initial": 3.301147479643844e-07,
+        "physics": null,
+        "total": 0.0007685586904746647,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 396,
+        "data": 0.0007422007874829734,
+        "initial": 3.488632802487514e-07,
+        "physics": null,
+        "total": 0.0007425496507632222,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 402,
+        "data": 0.0007173574509135099,
+        "initial": 3.6317011897677785e-07,
+        "physics": null,
+        "total": 0.0007177206210324868,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 408,
+        "data": 0.0006936396350633834,
+        "initial": 3.619186496773237e-07,
+        "physics": null,
+        "total": 0.0006940015537130607,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 414,
+        "data": 0.0006711471146997157,
+        "initial": 6.762179098172784e-07,
+        "physics": null,
+        "total": 0.000671823332609533,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 420,
+        "data": 0.0006520606705831564,
+        "initial": 4.4674778650281405e-05,
+        "physics": null,
+        "total": 0.0006967354492334378,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 426,
+        "data": 0.0007054027159920814,
+        "initial": 0.004505983728197784,
+        "physics": null,
+        "total": 0.005211386444189866,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 432,
+        "data": 0.0006343852964482989,
+        "initial": 0.0036445320868975007,
+        "physics": null,
+        "total": 0.0042789173833458,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 438,
+        "data": 0.0005966173398743197,
+        "initial": 8.591249232870555e-05,
+        "physics": null,
+        "total": 0.0006825298322030252,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 444,
+        "data": 0.000596990326965939,
+        "initial": 0.000401299529296587,
+        "physics": null,
+        "total": 0.000998289856262526,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 450,
+        "data": 0.0005842742555140144,
+        "initial": 0.000498331378268844,
+        "physics": null,
+        "total": 0.0010826056337828584,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 456,
+        "data": 0.0005617512881696655,
+        "initial": 0.00014649714075948517,
+        "physics": null,
+        "total": 0.0007082484289291507,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 462,
+        "data": 0.0005414080845737979,
+        "initial": 3.1756884511360977e-07,
+        "physics": null,
+        "total": 0.0005417256534189115,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 468,
+        "data": 0.0005258292371794392,
+        "initial": 5.1607969722137803e-05,
+        "physics": null,
+        "total": 0.000577437206901577,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 474,
+        "data": 0.0005127346082441135,
+        "initial": 4.120168276162114e-05,
+        "physics": null,
+        "total": 0.0005539362910057347,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 480,
+        "data": 0.0005011279358940844,
+        "initial": 1.1678788109961652e-06,
+        "physics": null,
+        "total": 0.0005022958147050806,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 486,
+        "data": 0.0004899434737827455,
+        "initial": 9.66050715829012e-06,
+        "physics": null,
+        "total": 0.0004996039809410356,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 492,
+        "data": 0.00047745446590619366,
+        "initial": 3.129077714910396e-06,
+        "physics": null,
+        "total": 0.00048058354362110405,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 498,
+        "data": 0.00046494568191007536,
+        "initial": 2.4525905165926176e-06,
+        "physics": null,
+        "total": 0.000467398272426668,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 504,
+        "data": 0.0004536519494631977,
+        "initial": 1.966236979312355e-06,
+        "physics": null,
+        "total": 0.00045561818644251006,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 510,
+        "data": 0.0004431455209659635,
+        "initial": 9.032520775795198e-07,
+        "physics": null,
+        "total": 0.000444048773043543,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 516,
+        "data": 0.0004324050920193454,
+        "initial": 5.096429158527843e-07,
+        "physics": null,
+        "total": 0.00043291473493519816,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 522,
+        "data": 0.0004218573051502462,
+        "initial": 9.348940723352145e-07,
+        "physics": null,
+        "total": 0.0004227921992225814,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 528,
+        "data": 0.0004120238837701181,
+        "initial": 4.3995693274416314e-07,
+        "physics": null,
+        "total": 0.00041246384070286226,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 534,
+        "data": 0.0004023153297780492,
+        "initial": 4.423055410741559e-07,
+        "physics": null,
+        "total": 0.0004027576353191234,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 540,
+        "data": 0.00039281356359309656,
+        "initial": 5.573762884279382e-07,
+        "physics": null,
+        "total": 0.0003933709398815245,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 546,
+        "data": 0.00038378094927147,
+        "initial": 4.3319532715046273e-07,
+        "physics": null,
+        "total": 0.0003842141445986204,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 552,
+        "data": 0.0003748739946113753,
+        "initial": 4.666188566334915e-07,
+        "physics": null,
+        "total": 0.0003753406134680088,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 558,
+        "data": 0.00036631731102496165,
+        "initial": 4.316573411180874e-07,
+        "physics": null,
+        "total": 0.0003667489683660797,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 564,
+        "data": 0.0003579857339080103,
+        "initial": 4.358540108254952e-07,
+        "physics": null,
+        "total": 0.0003584215879188358,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 570,
+        "data": 0.0003499208963116334,
+        "initial": 4.2539503358205025e-07,
+        "physics": null,
+        "total": 0.00035034629134521545,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 576,
+        "data": 0.00034208828023993797,
+        "initial": 4.262020929165543e-07,
+        "physics": null,
+        "total": 0.0003425144823328545,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 582,
+        "data": 0.00033450424932293145,
+        "initial": 4.14126118937312e-07,
+        "physics": null,
+        "total": 0.00033491837544186875,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 588,
+        "data": 0.00032713283373249965,
+        "initial": 4.1739131446809784e-07,
+        "physics": null,
+        "total": 0.00032755022504696773,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 594,
+        "data": 0.00031999869849932066,
+        "initial": 4.0375251887916655e-07,
+        "physics": null,
+        "total": 0.00032040245101819985,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 600,
+        "data": 0.0003130672130454461,
+        "initial": 4.0113628902510144e-07,
+        "physics": null,
+        "total": 0.0003134683493344712,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 606,
+        "data": 0.0003063439600889706,
+        "initial": 3.973583225138931e-07,
+        "physics": null,
+        "total": 0.0003067413184114845,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 612,
+        "data": 0.000299825193498975,
+        "initial": 3.8877781998542415e-07,
+        "physics": null,
+        "total": 0.00030021397131896045,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 618,
+        "data": 0.00029349831776599386,
+        "initial": 3.8182221497608974e-07,
+        "physics": null,
+        "total": 0.00029388013998096996,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 624,
+        "data": 0.00028735729602867436,
+        "initial": 3.758794176043827e-07,
+        "physics": null,
+        "total": 0.00028773317544627874,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 630,
+        "data": 0.00028139745682741684,
+        "initial": 3.6950757519061494e-07,
+        "physics": null,
+        "total": 0.00028176696440260744,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 636,
+        "data": 0.0002756137824090311,
+        "initial": 3.619021296256111e-07,
+        "physics": null,
+        "total": 0.0002759756845386567,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 642,
+        "data": 0.00027000497562938166,
+        "initial": 3.518950324537816e-07,
+        "physics": null,
+        "total": 0.00027035687066183546,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 648,
+        "data": 0.00026459395461585347,
+        "initial": 4.043737997769155e-07,
+        "physics": null,
+        "total": 0.00026499832841563037,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 654,
+        "data": 0.00025962525530640377,
+        "initial": 4.402945613378201e-06,
+        "physics": null,
+        "total": 0.000264028200919782,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 660,
+        "data": 0.00026009118409449816,
+        "initial": 0.0002850032327302988,
+        "physics": null,
+        "total": 0.000545094416824797,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 666,
+        "data": 0.00036578320451231155,
+        "initial": 0.008530879174572778,
+        "physics": null,
+        "total": 0.00889666237908509,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 672,
+        "data": 0.00026596497677311935,
+        "initial": 0.002348558492757807,
+        "physics": null,
+        "total": 0.0026145234695309264,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 678,
+        "data": 0.0002513727149196669,
+        "initial": 0.0008808413990867094,
+        "physics": null,
+        "total": 0.0011322141140063763,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 684,
+        "data": 0.0002503795105217758,
+        "initial": 0.00017676629471268028,
+        "physics": null,
+        "total": 0.0004271458052344561,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 690,
+        "data": 0.0002509035444548491,
+        "initial": 0.0005172506463138507,
+        "physics": null,
+        "total": 0.0007681541907686997,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 696,
+        "data": 0.00023810999916252983,
+        "initial": 8.862915504851975e-05,
+        "physics": null,
+        "total": 0.0003267391542110496,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 702,
+        "data": 0.00023054298093712428,
+        "initial": 3.064188728375105e-05,
+        "physics": null,
+        "total": 0.0002611848682208753,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 708,
+        "data": 0.0002268994480219326,
+        "initial": 8.273262624475025e-05,
+        "physics": null,
+        "total": 0.00030963207426668287,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 714,
+        "data": 0.00022314770822642584,
+        "initial": 6.782966753217445e-06,
+        "physics": null,
+        "total": 0.0002299306749796433,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 720,
+        "data": 0.00022047031988050455,
+        "initial": 1.4039260524115402e-05,
+        "physics": null,
+        "total": 0.00023450958040461997,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 726,
+        "data": 0.00021680163733763926,
+        "initial": 8.023788442795177e-06,
+        "physics": null,
+        "total": 0.00022482542578043443,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 732,
+        "data": 0.0002127424102222399,
+        "initial": 2.091321050104691e-06,
+        "physics": null,
+        "total": 0.00021483373127234457,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 738,
+        "data": 0.00020931465451251623,
+        "initial": 3.5309920246310527e-06,
+        "physics": null,
+        "total": 0.00021284564653714728,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 744,
+        "data": 0.0002063017110618343,
+        "initial": 6.160670975823463e-07,
+        "physics": null,
+        "total": 0.00020691777815941663,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 750,
+        "data": 0.0002031092282169115,
+        "initial": 8.868990588354722e-07,
+        "physics": null,
+        "total": 0.00020399612727574698,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 756,
+        "data": 0.00019978898278568137,
+        "initial": 6.488943307199812e-07,
+        "physics": null,
+        "total": 0.00020043787711640135,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 762,
+        "data": 0.00019676801513924736,
+        "initial": 3.169210450733101e-07,
+        "physics": null,
+        "total": 0.00019708493618432067,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 768,
+        "data": 0.00019384832553753868,
+        "initial": 3.6461213180259414e-07,
+        "physics": null,
+        "total": 0.00019421293766934126,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 774,
+        "data": 0.00019084768957171617,
+        "initial": 2.761139434274322e-07,
+        "physics": null,
+        "total": 0.0001911238035151436,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 780,
+        "data": 0.0001879963306388226,
+        "initial": 2.4966026891246714e-07,
+        "physics": null,
+        "total": 0.00018824599090773507,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 786,
+        "data": 0.000185229520318463,
+        "initial": 2.3496856848840736e-07,
+        "physics": null,
+        "total": 0.00018546448888695141,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 792,
+        "data": 0.00018246496912635192,
+        "initial": 2.48950538333032e-07,
+        "physics": null,
+        "total": 0.00018271391966468494,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 798,
+        "data": 0.00017981078474963921,
+        "initial": 2.1678833641624279e-07,
+        "physics": null,
+        "total": 0.00018002757308605545,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 804,
+        "data": 0.00017719441435233146,
+        "initial": 2.1554244572007315e-07,
+        "physics": null,
+        "total": 0.00017740995679805152,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 810,
+        "data": 0.0001746364684438118,
+        "initial": 2.1609910872555405e-07,
+        "physics": null,
+        "total": 0.00017485256755253736,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 816,
+        "data": 0.00017214353731680464,
+        "initial": 2.0758117140427318e-07,
+        "physics": null,
+        "total": 0.0001723511184882089,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 822,
+        "data": 0.00016969521851701048,
+        "initial": 2.088841197711305e-07,
+        "physics": null,
+        "total": 0.0001699041026367816,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 828,
+        "data": 0.0001673083157767362,
+        "initial": 2.0202442873587922e-07,
+        "physics": null,
+        "total": 0.00016751034020547208,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 834,
+        "data": 0.0001649674730101777,
+        "initial": 2.0105392218479443e-07,
+        "physics": null,
+        "total": 0.0001651685269323625,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 840,
+        "data": 0.00016268101634417338,
+        "initial": 1.9629259165437172e-07,
+        "physics": null,
+        "total": 0.00016287730893582776,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 846,
+        "data": 0.00016044155432447843,
+        "initial": 1.9381048073075404e-07,
+        "physics": null,
+        "total": 0.0001606353648052092,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 852,
+        "data": 0.00015825076109280664,
+        "initial": 1.9064682959686858e-07,
+        "physics": null,
+        "total": 0.0001584414079224035,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 858,
+        "data": 0.0001561071043876279,
+        "initial": 1.8707044536647777e-07,
+        "physics": null,
+        "total": 0.0001562941748329944,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 864,
+        "data": 0.0001540078091157413,
+        "initial": 1.84628101703929e-07,
+        "physics": null,
+        "total": 0.0001541924372174452,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 870,
+        "data": 0.0001519537864500027,
+        "initial": 1.812590729692656e-07,
+        "physics": null,
+        "total": 0.00015213504552297197,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 876,
+        "data": 0.00014994272536065595,
+        "initial": 1.7817316612829578e-07,
+        "physics": null,
+        "total": 0.00015012089852678423,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 882,
+        "data": 0.00014797340319085684,
+        "initial": 1.7547820255922677e-07,
+        "physics": null,
+        "total": 0.00014814888139341606,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 888,
+        "data": 0.00014604531381641443,
+        "initial": 1.7262921752662576e-07,
+        "physics": null,
+        "total": 0.00014621794303394106,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 894,
+        "data": 0.00014415737164594165,
+        "initial": 1.6967712678899097e-07,
+        "physics": null,
+        "total": 0.00014432704877273065,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 900,
+        "data": 0.00014230836278270772,
+        "initial": 1.6684025076098047e-07,
+        "physics": null,
+        "total": 0.0001424752030334687,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 906,
+        "data": 0.0001404973653023515,
+        "initial": 1.640668978001753e-07,
+        "physics": null,
+        "total": 0.00014066143220015169,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 912,
+        "data": 0.00013872348829310129,
+        "initial": 1.6130612461556762e-07,
+        "physics": null,
+        "total": 0.00013888479441771687,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 918,
+        "data": 0.00013698597364082525,
+        "initial": 1.584221278879896e-07,
+        "physics": null,
+        "total": 0.00013714439576871323,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 924,
+        "data": 0.00013528458047530804,
+        "initial": 1.5512104926490862e-07,
+        "physics": null,
+        "total": 0.00013543970152457295,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 930,
+        "data": 0.00013362199998767817,
+        "initial": 1.5585043508957445e-07,
+        "physics": null,
+        "total": 0.00013377785042276773,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 936,
+        "data": 0.00013202231872954084,
+        "initial": 3.978469185180102e-07,
+        "physics": null,
+        "total": 0.00013242016564805884,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 942,
+        "data": 0.0001307898970189023,
+        "initial": 1.281973874762e-05,
+        "physics": null,
+        "total": 0.0001436096357665223,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 948,
+        "data": 0.0001403341626592789,
+        "initial": 0.0007921876597948095,
+        "physics": null,
+        "total": 0.0009325218224540884,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 954,
+        "data": 0.00023483857202255805,
+        "initial": 0.008011768586983286,
+        "physics": null,
+        "total": 0.008246607159005844,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 960,
+        "data": 0.00013367710508990587,
+        "initial": 0.00028397174673664083,
+        "physics": null,
+        "total": 0.0004176488518265467,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 966,
+        "data": 0.00014972139054570527,
+        "initial": 0.001933022972329469,
+        "physics": null,
+        "total": 0.0020827443628751744,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 972,
+        "data": 0.00013131394402192834,
+        "initial": 6.208536894662832e-05,
+        "physics": null,
+        "total": 0.00019339931296855667,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 978,
+        "data": 0.0001341294781292465,
+        "initial": 0.0002663564427904482,
+        "physics": null,
+        "total": 0.00040048592091969474,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 984,
+        "data": 0.0001311226979119042,
+        "initial": 0.0002744836735305041,
+        "physics": null,
+        "total": 0.0004056063714424083,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 990,
+        "data": 0.00012427355779882248,
+        "initial": 2.091735510063403e-05,
+        "physics": null,
+        "total": 0.0001451909128994565,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 996,
+        "data": 0.0001225234456476765,
+        "initial": 3.0866388988790545e-05,
+        "physics": null,
+        "total": 0.00015338983463646707,
+        "b": null,
+        "c": null
+      },
+      {
+        "step": 1000,
+        "data": 0.00012180364292142858,
+        "initial": 5.2978220706993605e-06,
+        "physics": null,
+        "total": 0.00012710146499212793,
+        "b": null,
+        "c": null
+      }
+    ],
+    "PINN": [
+      {
+        "step": 1,
+        "data": 0.46259414190101894,
+        "initial": 0.9354148748064527,
+        "physics": 1.4396010837733035,
+        "total": 2.8376101004807754,
+        "b": 0.1269280110429725,
+        "c": 0.018149927917809738
+      },
+      {
+        "step": 6,
+        "data": 0.4840675328202576,
+        "initial": 0.8245838125939268,
+        "physics": 0.29205772085219717,
+        "total": 1.6007090662663814,
+        "b": 0.12594765630645613,
+        "c": 0.018011422371097867
+      },
+      {
+        "step": 12,
+        "data": 0.5744397492135728,
+        "initial": 0.3105150078698354,
+        "physics": 0.20239337017810358,
+        "total": 1.0873481272615118,
+        "b": 0.12548574424016226,
+        "c": 0.01791982025830964
+      },
+      {
+        "step": 18,
+        "data": 0.5998946932376316,
+        "initial": 0.17991772949419055,
+        "physics": 0.11261944752882884,
+        "total": 0.892431870260651,
+        "b": 0.12609259271202622,
+        "c": 0.017762015410980967
+      },
+      {
+        "step": 24,
+        "data": 0.5649226760191961,
+        "initial": 0.12991615678783844,
+        "physics": 0.1244057867321515,
+        "total": 0.819244619539186,
+        "b": 0.12720839391016656,
+        "c": 0.01760777836187292
+      },
+      {
+        "step": 30,
+        "data": 0.5042099929533148,
+        "initial": 0.09896354667825673,
+        "physics": 0.11525523627566804,
+        "total": 0.7184287759072395,
+        "b": 0.12854685433508475,
+        "c": 0.017545076540842832
+      },
+      {
+        "step": 36,
+        "data": 0.43214129356419206,
+        "initial": 0.10983084574076843,
+        "physics": 0.08164783314627796,
+        "total": 0.6236199724512385,
+        "b": 0.13003984693334136,
+        "c": 0.017616044780411018
+      },
+      {
+        "step": 42,
+        "data": 0.3929057498392388,
+        "initial": 0.076300711393009,
+        "physics": 0.0872064683282785,
+        "total": 0.5564129295605262,
+        "b": 0.13129059171832605,
+        "c": 0.017648349161358455
+      },
+      {
+        "step": 48,
+        "data": 0.37314876236146777,
+        "initial": 0.04419397021077238,
+        "physics": 0.09184255482351983,
+        "total": 0.50918528739576,
+        "b": 0.13225863612231262,
+        "c": 0.017542418991855883
+      },
+      {
+        "step": 54,
+        "data": 0.360558075538728,
+        "initial": 0.021120549298375795,
+        "physics": 0.09850455420163766,
+        "total": 0.48018317903874147,
+        "b": 0.13264156134086239,
+        "c": 0.01731994835744438
+      },
+      {
+        "step": 60,
+        "data": 0.3454978823401138,
+        "initial": 0.016098498012307557,
+        "physics": 0.09972184009593503,
+        "total": 0.4613182204483564,
+        "b": 0.13228489802936846,
+        "c": 0.017030557065090685
+      },
+      {
+        "step": 66,
+        "data": 0.33660977309519147,
+        "initial": 0.014171094081046172,
+        "physics": 0.09871706410605353,
+        "total": 0.44949793128229115,
+        "b": 0.1311383866671917,
+        "c": 0.0167083362468446
+      },
+      {
+        "step": 72,
+        "data": 0.33528066184972327,
+        "initial": 0.013856828829107498,
+        "physics": 0.09274274098438808,
+        "total": 0.4418802316632188,
+        "b": 0.12943031311694006,
+        "c": 0.016383926614501627
+      },
+      {
+        "step": 78,
+        "data": 0.3367455736149372,
+        "initial": 0.0106448825305462,
+        "physics": 0.08867975219177467,
+        "total": 0.436070208337258,
+        "b": 0.12744595484196983,
+        "c": 0.0160691921889287
+      },
+      {
+        "step": 84,
+        "data": 0.3349622621117059,
+        "initial": 0.010620147223314936,
+        "physics": 0.08506862333249397,
+        "total": 0.4306510326675148,
+        "b": 0.12544293451480795,
+        "c": 0.015770738516564197
+      },
+      {
+        "step": 90,
+        "data": 0.33109485219526785,
+        "initial": 0.011051763367373698,
+        "physics": 0.08323003047726221,
+        "total": 0.42537664603990377,
+        "b": 0.1235687735477359,
+        "c": 0.015504053076713667
+      },
+      {
+        "step": 96,
+        "data": 0.3264141993641951,
+        "initial": 0.01036323706966921,
+        "physics": 0.08335637095077734,
+        "total": 0.4201338073846416,
+        "b": 0.12190383545661702,
+        "c": 0.015268806942578018
+      },
+      {
+        "step": 102,
+        "data": 0.3215419619361565,
+        "initial": 0.01022695037526885,
+        "physics": 0.0831221818507834,
+        "total": 0.4148910941622087,
+        "b": 0.12046617803881408,
+        "c": 0.015064475581767834
+      },
+      {
+        "step": 108,
+        "data": 0.3160027675141734,
+        "initial": 0.009893040249063602,
+        "physics": 0.08376044356321422,
+        "total": 0.4096562513264512,
+        "b": 0.1192391159479069,
+        "c": 0.014885144158763398
+      },
+      {
+        "step": 114,
+        "data": 0.31083775645611106,
+        "initial": 0.009422802966459446,
+        "physics": 0.08413316617791115,
+        "total": 0.40439372560048165,
+        "b": 0.1181955863335377,
+        "c": 0.014726643480894454
+      },
+      {
+        "step": 120,
+        "data": 0.3060846277235097,
+        "initial": 0.008991294858240375,
+        "physics": 0.08393539136049005,
+        "total": 0.3990113139422401,
+        "b": 0.1173155501896901,
+        "c": 0.014587020720805192
+      },
+      {
+        "step": 126,
+        "data": 0.30112059926436113,
+        "initial": 0.008451637744682472,
+        "physics": 0.08389131426551126,
+        "total": 0.3934635512745549,
+        "b": 0.11659214476722189,
+        "c": 0.014464209774322521
+      },
+      {
+        "step": 132,
+        "data": 0.2962068392218279,
+        "initial": 0.007976019655872019,
+        "physics": 0.08353487413084336,
+        "total": 0.3877177330085433,
+        "b": 0.11602578814124376,
+        "c": 0.014357778742096653
+      },
+      {
+        "step": 138,
+        "data": 0.2911888426799853,
+        "initial": 0.007517380068691971,
+        "physics": 0.08302755255296454,
+        "total": 0.38173377530164176,
+        "b": 0.11562038133097431,
+        "c": 0.014267342675321221
+      },
+      {
+        "step": 144,
+        "data": 0.28586587371005684,
+        "initial": 0.007055450528880644,
+        "physics": 0.08254754083744516,
+        "total": 0.3754688650763826,
+        "b": 0.11538171760687695,
+        "c": 0.014192264380978143
+      },
+      {
+        "step": 150,
+        "data": 0.28023355613098005,
+        "initial": 0.0066066549430969955,
+        "physics": 0.08203210166771441,
+        "total": 0.36887231274179144,
+        "b": 0.11531671275849471,
+        "c": 0.014132779765061814
+      },
+      {
+        "step": 156,
+        "data": 0.274312819853674,
+        "initial": 0.006145321770203834,
+        "physics": 0.08142640110732746,
+        "total": 0.3618845427312053,
+        "b": 0.11543354621857549,
+        "c": 0.01408922582026667
+      },
+      {
+        "step": 162,
+        "data": 0.2680185620354224,
+        "initial": 0.0056954766304045555,
+        "physics": 0.08071728870588508,
+        "total": 0.354431327371712,
+        "b": 0.1157416913197416,
+        "c": 0.014062133388503414
+      },
+      {
+        "step": 168,
+        "data": 0.26128218596601194,
+        "initial": 0.005249521151970303,
+        "physics": 0.07988742021898064,
+        "total": 0.3464191273369629,
+        "b": 0.11625186022323206,
+        "c": 0.014052399219637024
+      },
+      {
+        "step": 174,
+        "data": 0.2540802006172119,
+        "initial": 0.004784253814068958,
+        "physics": 0.07886689124381698,
+        "total": 0.3377313456750978,
+        "b": 0.11697612575909584,
+        "c": 0.01406111902076303
+      },
+      {
+        "step": 180,
+        "data": 0.24626876582826845,
+        "initial": 0.004317883609110032,
+        "physics": 0.07764293166932867,
+        "total": 0.32822958110670714,
+        "b": 0.11792744163656835,
+        "c": 0.014089847578721644
+      },
+      {
+        "step": 186,
+        "data": 0.23774344489105745,
+        "initial": 0.0038566705478644374,
+        "physics": 0.07616782159283993,
+        "total": 0.3177679370317618,
+        "b": 0.11911862071665041,
+        "c": 0.014140480259343917
+      },
+      {
+        "step": 192,
+        "data": 0.22842685998178466,
+        "initial": 0.0033932247891590582,
+        "physics": 0.07440688880371446,
+        "total": 0.3062269735746582,
+        "b": 0.12056162553262949,
+        "c": 0.014215249526865755
+      },
+      {
+        "step": 198,
+        "data": 0.21827176229084772,
+        "initial": 0.002939693906384001,
+        "physics": 0.07235129065414417,
+        "total": 0.29356274685137584,
+        "b": 0.1222665127147869,
+        "c": 0.01431655449901619
+      },
+      {
+        "step": 204,
+        "data": 0.20728657428298553,
+        "initial": 0.002506986835534841,
+        "physics": 0.07005399524450961,
+        "total": 0.27984755636303,
+        "b": 0.12423888457172491,
+        "c": 0.014446567920392289
+      },
+      {
+        "step": 210,
+        "data": 0.1955157233228637,
+        "initial": 0.00210336964449879,
+        "physics": 0.06765554940125026,
+        "total": 0.26527464236861276,
+        "b": 0.12647641965850942,
+        "c": 0.014606492165842306
+      },
+      {
+        "step": 216,
+        "data": 0.18301974588311268,
+        "initial": 0.0017409040900100827,
+        "physics": 0.06535506973848375,
+        "total": 0.2501157197116065,
+        "b": 0.12896521536253966,
+        "c": 0.01479585238960629
+      },
+      {
+        "step": 222,
+        "data": 0.16995425431569094,
+        "initial": 0.001430426829517314,
+        "physics": 0.06326136412205728,
+        "total": 0.2346460452672655,
+        "b": 0.13167788088085175,
+        "c": 0.015012182821816109
+      },
+      {
+        "step": 228,
+        "data": 0.15661926403971252,
+        "initial": 0.0011826301649592395,
+        "physics": 0.06126372764166954,
+        "total": 0.2190656218463413,
+        "b": 0.13457570032023286,
+        "c": 0.015251560163527397
+      },
+      {
+        "step": 234,
+        "data": 0.14339560084777453,
+        "initial": 0.0009977257378128246,
+        "physics": 0.0590705251125019,
+        "total": 0.20346385169808925,
+        "b": 0.13761464516875976,
+        "c": 0.01550985107575459
+      },
+      {
+        "step": 240,
+        "data": 0.1305020887293335,
+        "initial": 0.0008608830415808955,
+        "physics": 0.05651562379259438,
+        "total": 0.18787859556350878,
+        "b": 0.14075234889005656,
+        "c": 0.0157836828819695
+      },
+      {
+        "step": 246,
+        "data": 0.1179676703549943,
+        "initial": 0.0007534910599862185,
+        "physics": 0.05367808590979942,
+        "total": 0.17239924732477993,
+        "b": 0.14395256230023373,
+        "c": 0.01607118160726737
+      },
+      {
+        "step": 252,
+        "data": 0.10595528572491565,
+        "initial": 0.0006745578401206125,
+        "physics": 0.0505936873775334,
+        "total": 0.15722353094256966,
+        "b": 0.14718674862279976,
+        "c": 0.01637234978757377
+      },
+      {
+        "step": 258,
+        "data": 0.09472181811924436,
+        "initial": 0.0006185982851674888,
+        "physics": 0.0472840580452251,
+        "total": 0.14262447444963694,
+        "b": 0.1504346166834086,
+        "c": 0.016687859912283304
+      },
+      {
+        "step": 264,
+        "data": 0.08426321634195456,
+        "initial": 0.0005556229537687972,
+        "physics": 0.044015389347011075,
+        "total": 0.12883422864273442,
+        "b": 0.1536826375191757,
+        "c": 0.01701736863370025
+      },
+      {
+        "step": 270,
+        "data": 0.07445392435015603,
+        "initial": 0.00047844006627376643,
+        "physics": 0.04107045775670102,
+        "total": 0.11600282217313082,
+        "b": 0.15692028448077205,
+        "c": 0.017358981217254103
+      },
+      {
+        "step": 276,
+        "data": 0.06531588516488056,
+        "initial": 0.0004091374154872636,
+        "physics": 0.038465917687530285,
+        "total": 0.1041909402678981,
+        "b": 0.160136622513163,
+        "c": 0.01770994549363946
+      },
+      {
+        "step": 282,
+        "data": 0.056922739201878736,
+        "initial": 0.00035507178216447245,
+        "physics": 0.03606738763387389,
+        "total": 0.0933451986179171,
+        "b": 0.16331746742352712,
+        "c": 0.01806687883547055
+      },
+      {
+        "step": 288,
+        "data": 0.04941168682147449,
+        "initial": 0.0003668338435782074,
+        "physics": 0.03362227338272099,
+        "total": 0.08340079404777367,
+        "b": 0.16644452766216603,
+        "c": 0.018425940723488753
+      },
+      {
+        "step": 294,
+        "data": 0.04287592960221009,
+        "initial": 0.0002933301683400648,
+        "physics": 0.03177179977910643,
+        "total": 0.07494105954965657,
+        "b": 0.16949719771572655,
+        "c": 0.018782700629029005
+      },
+      {
+        "step": 300,
+        "data": 0.03748169076140069,
+        "initial": 0.000447906855960801,
+        "physics": 0.030073623484965936,
+        "total": 0.06800322110232743,
+        "b": 0.1724533912202309,
+        "c": 0.0191329112327247
+      },
+      {
+        "step": 306,
+        "data": 0.03273517509307714,
+        "initial": 0.0006045530248734231,
+        "physics": 0.0281971962442684,
+        "total": 0.06153692436221897,
+        "b": 0.17529373889816136,
+        "c": 0.019470423560290495
+      },
+      {
+        "step": 312,
+        "data": 0.028691495224732643,
+        "initial": 0.0003701834659811757,
+        "physics": 0.025344653670889596,
+        "total": 0.054406332361603416,
+        "b": 0.17799180288619776,
+        "c": 0.01979039509301146
+      },
+      {
+        "step": 318,
+        "data": 0.02500976164152048,
+        "initial": 0.0002447781285931926,
+        "physics": 0.02278737399150002,
+        "total": 0.048041913761613694,
+        "b": 0.18051945062146885,
+        "c": 0.020090324612567673
+      },
+      {
+        "step": 324,
+        "data": 0.0216767400135117,
+        "initial": 0.00020281928672778856,
+        "physics": 0.02067962425865296,
+        "total": 0.04255918355889245,
+        "b": 0.1828432495421754,
+        "c": 0.020367466611196594
+      },
+      {
+        "step": 330,
+        "data": 0.01867981914643949,
+        "initial": 0.00017011090045375072,
+        "physics": 0.018785180782992697,
+        "total": 0.03763511082988594,
+        "b": 0.18492742919505809,
+        "c": 0.020618572477381792
+      },
+      {
+        "step": 336,
+        "data": 0.016032713740759444,
+        "initial": 0.00014440143881423468,
+        "physics": 0.01696680291106848,
+        "total": 0.033143918090642155,
+        "b": 0.1867290881808145,
+        "c": 0.020840034961369176
+      },
+      {
+        "step": 342,
+        "data": 0.013692784348848035,
+        "initial": 0.00020612776060029408,
+        "physics": 0.015532751844631772,
+        "total": 0.0294316639540801,
+        "b": 0.18820509109692754,
+        "c": 0.02102799093207696
+      },
+      {
+        "step": 348,
+        "data": 0.011610496196137637,
+        "initial": 0.00011164853638946831,
+        "physics": 0.014383866986072453,
+        "total": 0.02610601171859956,
+        "b": 0.18931232770323156,
+        "c": 0.021178567838939656
+      },
+      {
+        "step": 354,
+        "data": 0.009840504088402596,
+        "initial": 0.0001571774252468115,
+        "physics": 0.013278159991075037,
+        "total": 0.023275841504724445,
+        "b": 0.19001219003248315,
+        "c": 0.021288523970467158
+      },
+      {
+        "step": 360,
+        "data": 0.00830116374720001,
+        "initial": 9.887301448536443e-05,
+        "physics": 0.012431449031898106,
+        "total": 0.02083148579358348,
+        "b": 0.1902735482298846,
+        "c": 0.02135423864088796
+      },
+      {
+        "step": 366,
+        "data": 0.007001844797571474,
+        "initial": 9.362891900352812e-05,
+        "physics": 0.01185224617454616,
+        "total": 0.018947719891121165,
+        "b": 0.19007724740301152,
+        "c": 0.021373217743744035
+      },
+      {
+        "step": 372,
+        "data": 0.005930004193918357,
+        "initial": 0.0020229020627790246,
+        "physics": 0.015514030382902052,
+        "total": 0.023466936639599433,
+        "b": 0.18941990933978153,
+        "c": 0.021343875627854433
+      },
+      {
+        "step": 378,
+        "data": 0.0051245763720877005,
+        "initial": 0.0013779563907553047,
+        "physics": 0.012359602510773556,
+        "total": 0.018862135273616562,
+        "b": 0.1883228989137966,
+        "c": 0.021269646693028336
+      },
+      {
+        "step": 384,
+        "data": 0.004398328750952155,
+        "initial": 0.00012440822527447443,
+        "physics": 0.010242797374207014,
+        "total": 0.014765534350433644,
+        "b": 0.18682673989878923,
+        "c": 0.021150587584768923
+      },
+      {
+        "step": 390,
+        "data": 0.0038386059365113708,
+        "initial": 0.00029663806519043324,
+        "physics": 0.010716027818167202,
+        "total": 0.014851271819869005,
+        "b": 0.18499080678195698,
+        "c": 0.02099293141374741
+      },
+      {
+        "step": 396,
+        "data": 0.003395662726049604,
+        "initial": 8.863092622719991e-05,
+        "physics": 0.009562159017575494,
+        "total": 0.013046452669852299,
+        "b": 0.18287317266831465,
+        "c": 0.02080212743290978
+      },
+      {
+        "step": 402,
+        "data": 0.003023660035346868,
+        "initial": 0.0002117209569116239,
+        "physics": 0.009376921935500212,
+        "total": 0.012612302927758704,
+        "b": 0.18053289304730719,
+        "c": 0.020582684221533955
+      },
+      {
+        "step": 408,
+        "data": 0.0027148965356081495,
+        "initial": 6.0928132467409515e-05,
+        "physics": 0.009222952527697972,
+        "total": 0.011998777195773531,
+        "b": 0.17802609255307245,
+        "c": 0.020340120240463645
+      },
+      {
+        "step": 414,
+        "data": 0.0024628960808437054,
+        "initial": 9.844283523848191e-05,
+        "physics": 0.008827048143097717,
+        "total": 0.011388387059179904,
+        "b": 0.1754054668438343,
+        "c": 0.020080714139930882
+      },
+      {
+        "step": 420,
+        "data": 0.0022542980342687437,
+        "initial": 4.3234581377345096e-05,
+        "physics": 0.008650177415967636,
+        "total": 0.010947710031613725,
+        "b": 0.17271542667392614,
+        "c": 0.019808916718957795
+      },
+      {
+        "step": 426,
+        "data": 0.0020810889040300774,
+        "initial": 6.540476275772414e-05,
+        "physics": 0.00844877986048169,
+        "total": 0.01059527352726949,
+        "b": 0.16999402324400964,
+        "c": 0.019529456294334502
+      },
+      {
+        "step": 432,
+        "data": 0.0019386902954007398,
+        "initial": 3.814754284190978e-05,
+        "physics": 0.008322572962539406,
+        "total": 0.010299410800782055,
+        "b": 0.16727120514390903,
+        "c": 0.01924586571889736
+      },
+      {
+        "step": 438,
+        "data": 0.0018176748740900378,
+        "initial": 7.114689734657534e-05,
+        "physics": 0.00814816546805849,
+        "total": 0.010036987239495103,
+        "b": 0.1645708848147933,
+        "c": 0.018961405142585836
+      },
+      {
+        "step": 444,
+        "data": 0.0017186820221191013,
+        "initial": 4.587891941696953e-05,
+        "physics": 0.008025283152966538,
+        "total": 0.00978984409450261,
+        "b": 0.16191063307545137,
+        "c": 0.01867830228251063
+      },
+      {
+        "step": 450,
+        "data": 0.0016355563632203978,
+        "initial": 3.484372717769026e-05,
+        "physics": 0.007926165447428163,
+        "total": 0.00959656553782625,
+        "b": 0.15930364367198455,
+        "c": 0.01839854985165814
+      },
+      {
+        "step": 456,
+        "data": 0.0015653402659016541,
+        "initial": 3.1338990543462436e-05,
+        "physics": 0.007828859946646272,
+        "total": 0.00942553920309139,
+        "b": 0.15675899799304813,
+        "c": 0.01812357585493933
+      },
+      {
+        "step": 462,
+        "data": 0.0015085177779254144,
+        "initial": 3.305326446873248e-05,
+        "physics": 0.007828467695774395,
+        "total": 0.009370038738168543,
+        "b": 0.1542826010255549,
+        "c": 0.017854369540806273
+      },
+      {
+        "step": 468,
+        "data": 0.001480500270069476,
+        "initial": 0.0004746902897202155,
+        "physics": 0.00914464047428126,
+        "total": 0.011099831034070952,
+        "b": 0.15187789945588911,
+        "c": 0.017591569147259407
+      },
+      {
+        "step": 474,
+        "data": 0.001425467729265771,
+        "initial": 7.629617133826949e-05,
+        "physics": 0.007856856186371393,
+        "total": 0.009358620086975434,
+        "b": 0.1495479096859173,
+        "c": 0.017336506217058262
+      },
+      {
+        "step": 480,
+        "data": 0.0013702833255516782,
+        "initial": 0.00018344395753087478,
+        "physics": 0.007538115723828423,
+        "total": 0.009091843006910976,
+        "b": 0.14729494254550723,
+        "c": 0.017089421782580418
+      },
+      {
+        "step": 486,
+        "data": 0.0013486110677452528,
+        "initial": 2.8230106028656008e-05,
+        "physics": 0.007432099536135323,
+        "total": 0.008808940709909232,
+        "b": 0.14511896927212822,
+        "c": 0.016850155160648434
+      },
+      {
+        "step": 492,
+        "data": 0.0013219443093926448,
+        "initial": 3.713216965072007e-05,
+        "physics": 0.007324209118878605,
+        "total": 0.00868328559792197,
+        "b": 0.14301817724951182,
+        "c": 0.016618895766104327
+      },
+      {
+        "step": 498,
+        "data": 0.0012922705483935926,
+        "initial": 5.070619848860884e-05,
+        "physics": 0.007255782019933979,
+        "total": 0.00859875876681618,
+        "b": 0.1409886802956243,
+        "c": 0.016395045350965698
+      },
+      {
+        "step": 504,
+        "data": 0.0012692752070238159,
+        "initial": 3.6720767379125156e-05,
+        "physics": 0.007211670563617669,
+        "total": 0.00851766653802061,
+        "b": 0.13902714686911752,
+        "c": 0.016178349401819586
+      },
+      {
+        "step": 510,
+        "data": 0.001248897058247007,
+        "initial": 3.330979104015002e-05,
+        "physics": 0.007162467692396097,
+        "total": 0.008444674541683253,
+        "b": 0.13713006712315567,
+        "c": 0.015968533308681553
+      },
+      {
+        "step": 516,
+        "data": 0.0012257374831928995,
+        "initial": 6.0920814612925874e-05,
+        "physics": 0.007100004932418922,
+        "total": 0.008386663230224746,
+        "b": 0.1352943210804636,
+        "c": 0.015765330904551407
+      },
+      {
+        "step": 522,
+        "data": 0.0012134771108468162,
+        "initial": 2.320360350465566e-05,
+        "physics": 0.0070968225779454,
+        "total": 0.008333503292296872,
+        "b": 0.133516837568755,
+        "c": 0.015568357011693693
+      },
+      {
+        "step": 528,
+        "data": 0.0011923344380657301,
+        "initial": 5.9889798925687375e-05,
+        "physics": 0.007010252528466212,
+        "total": 0.008262476765457629,
+        "b": 0.13179504263107608,
+        "c": 0.015377493570093765
+      },
+      {
+        "step": 534,
+        "data": 0.0011798303243881051,
+        "initial": 3.9068138508510094e-05,
+        "physics": 0.006973887451080197,
+        "total": 0.008192785913976812,
+        "b": 0.130126258954744,
+        "c": 0.015192366007561534
+      },
+      {
+        "step": 540,
+        "data": 0.0011674166162896486,
+        "initial": 2.862826982107936e-05,
+        "physics": 0.006949775460480335,
+        "total": 0.008145820346591063,
+        "b": 0.12850818313832443,
+        "c": 0.015012796429865628
+      },
+      {
+        "step": 546,
+        "data": 0.001154313797365522,
+        "initial": 3.339741400830516e-05,
+        "physics": 0.0069011330677230314,
+        "total": 0.008088844279096858,
+        "b": 0.12693862890867413,
+        "c": 0.014838589168988425
+      },
+      {
+        "step": 552,
+        "data": 0.0011420798642515935,
+        "initial": 4.10939465082073e-05,
+        "physics": 0.0068571067280283286,
+        "total": 0.008040280538788129,
+        "b": 0.12541544174684396,
+        "c": 0.014669512572332725
+      },
+      {
+        "step": 558,
+        "data": 0.0011309236147681303,
+        "initial": 4.803203675020584e-05,
+        "physics": 0.006819292794255749,
+        "total": 0.007998248445774086,
+        "b": 0.12393660351798186,
+        "c": 0.014505360264305997
+      },
+      {
+        "step": 564,
+        "data": 0.0011195493557434064,
+        "initial": 7.329583915123988e-05,
+        "physics": 0.006793049772241233,
+        "total": 0.00798589496713588,
+        "b": 0.1225002138365769,
+        "c": 0.014345948773075379
+      },
+      {
+        "step": 570,
+        "data": 0.001104031181957185,
+        "initial": 0.00030332601238096873,
+        "physics": 0.007065647833412849,
+        "total": 0.008473005027751002,
+        "b": 0.12110450208124063,
+        "c": 0.014191137128434084
+      },
+      {
+        "step": 576,
+        "data": 0.001088583767088429,
+        "initial": 0.0019854875846325487,
+        "physics": 0.010020731176204419,
+        "total": 0.013094802527925397,
+        "b": 0.11974789444506052,
+        "c": 0.014040883829145798
+      },
+      {
+        "step": 582,
+        "data": 0.0011338055065131904,
+        "initial": 0.00039796236525040595,
+        "physics": 0.008107067660929002,
+        "total": 0.009638835532692598,
+        "b": 0.11842889065277669,
+        "c": 0.013894500259801315
+      },
+      {
+        "step": 588,
+        "data": 0.0010805867569661073,
+        "initial": 0.0005385397233884549,
+        "physics": 0.007251967768652001,
+        "total": 0.008871094249006563,
+        "b": 0.1171494937409924,
+        "c": 0.013753441977710073
+      },
+      {
+        "step": 594,
+        "data": 0.0011128245838078045,
+        "initial": 0.00013638397155669933,
+        "physics": 0.007212244244668031,
+        "total": 0.008461452800032535,
+        "b": 0.11590650511602131,
+        "c": 0.013616210716311224
+      },
+      {
+        "step": 600,
+        "data": 0.0010739935841487635,
+        "initial": 0.00026197277685729515,
+        "physics": 0.006792157968504912,
+        "total": 0.008128124329510971,
+        "b": 0.11469833974431631,
+        "c": 0.013483280040630652
+      },
+      {
+        "step": 606,
+        "data": 0.0010870104069994418,
+        "initial": 3.209866978202467e-05,
+        "physics": 0.006784294685818863,
+        "total": 0.00790340376260033,
+        "b": 0.11352146779398058,
+        "c": 0.013353575662215652
+      },
+      {
+        "step": 612,
+        "data": 0.0010649744400453738,
+        "initial": 0.0001117074439082824,
+        "physics": 0.00659869537209991,
+        "total": 0.007775377256053566,
+        "b": 0.11237440890339069,
+        "c": 0.013227377586700527
+      },
+      {
+        "step": 618,
+        "data": 0.0010669332336413109,
+        "initial": 1.8882365603296057e-05,
+        "physics": 0.006614892791012417,
+        "total": 0.007700708390257023,
+        "b": 0.11125470279469891,
+        "c": 0.013104079290308416
+      },
+      {
+        "step": 624,
+        "data": 0.0010544030162407416,
+        "initial": 6.839832744419709e-05,
+        "physics": 0.006525097846498273,
+        "total": 0.007647899190183212,
+        "b": 0.11016131592502588,
+        "c": 0.012983785077980436
+      },
+      {
+        "step": 630,
+        "data": 0.0010531355102344877,
+        "initial": 2.204253856105926e-05,
+        "physics": 0.006527762255485103,
+        "total": 0.00760294030428065,
+        "b": 0.1090926841336304,
+        "c": 0.01286613486530756
+      },
+      {
+        "step": 636,
+        "data": 0.0010437324417008128,
+        "initial": 4.6865881770599116e-05,
+        "physics": 0.006473769632481994,
+        "total": 0.007564367955953406,
+        "b": 0.1080479938015831,
+        "c": 0.012751158946958387
+      },
+      {
+        "step": 642,
+        "data": 0.0010413305339010428,
+        "initial": 3.213960297715926e-05,
+        "physics": 0.006462483059293759,
+        "total": 0.007535953196171961,
+        "b": 0.10702627519992423,
+        "c": 0.012638684359436327
+      },
+      {
+        "step": 648,
+        "data": 0.0010344941106843121,
+        "initial": 3.270011125720268e-05,
+        "physics": 0.006444854991828499,
+        "total": 0.0075120492137700145,
+        "b": 0.1060267639527296,
+        "c": 0.01252864534735204
+      },
+      {
+        "step": 654,
+        "data": 0.0010304280509723966,
+        "initial": 3.6475752990460056e-05,
+        "physics": 0.006416588289295303,
+        "total": 0.0074834920932581594,
+        "b": 0.10504879131207881,
+        "c": 0.012420993271483256
+      },
+      {
+        "step": 660,
+        "data": 0.0010264683384700378,
+        "initial": 3.585570867162404e-05,
+        "physics": 0.0063972978354689776,
+        "total": 0.00745962188261064,
+        "b": 0.10409165544589255,
+        "c": 0.012315638746706591
+      },
+      {
+        "step": 666,
+        "data": 0.0010217133128449696,
+        "initial": 3.523599639113797e-05,
+        "physics": 0.006377492133125299,
+        "total": 0.007434441442361407,
+        "b": 0.10315472276801509,
+        "c": 0.012212519058255981
+      },
+      {
+        "step": 672,
+        "data": 0.0010179248445353558,
+        "initial": 3.291494773504233e-05,
+        "physics": 0.0063606813587894495,
+        "total": 0.007411521151059848,
+        "b": 0.10223738752827798,
+        "c": 0.012111576070473442
+      },
+      {
+        "step": 678,
+        "data": 0.0010144664018327755,
+        "initial": 3.0511438885895108e-05,
+        "physics": 0.006344271769740608,
+        "total": 0.007389249610459279,
+        "b": 0.10133902680756036,
+        "c": 0.012012743537437745
+      },
+      {
+        "step": 684,
+        "data": 0.001011008926098408,
+        "initial": 2.7349360415199813e-05,
+        "physics": 0.006332984091338656,
+        "total": 0.007371342377852264,
+        "b": 0.1004590278230577,
+        "c": 0.011915953088298768
+      },
+      {
+        "step": 690,
+        "data": 0.001008155746280602,
+        "initial": 2.1297889362287672e-05,
+        "physics": 0.006372146591953171,
+        "total": 0.00740160022759606,
+        "b": 0.09959678558724787,
+        "c": 0.011821131459061133
+      },
+      {
+        "step": 696,
+        "data": 0.0010118475728320452,
+        "initial": 9.622573669741934e-05,
+        "physics": 0.007100430399449632,
+        "total": 0.008208503708979097,
+        "b": 0.0987516538511348,
+        "c": 0.011728180617697335
+      },
+      {
+        "step": 702,
+        "data": 0.0010667291129574884,
+        "initial": 0.0011982357595029663,
+        "physics": 0.009623394861374847,
+        "total": 0.011888359733835303,
+        "b": 0.09792315608732603,
+        "c": 0.01163711318030134
+      },
+      {
+        "step": 708,
+        "data": 0.0009844706553278426,
+        "initial": 0.0004776203863351508,
+        "physics": 0.006696240383962525,
+        "total": 0.008158331425625519,
+        "b": 0.09711279778638633,
+        "c": 0.011548475992333027
+      },
+      {
+        "step": 714,
+        "data": 0.00101982214900427,
+        "initial": 5.146950770403834e-05,
+        "physics": 0.006546775746626393,
+        "total": 0.007618067403334702,
+        "b": 0.09631987940138248,
+        "c": 0.011461579795325659
+      },
+      {
+        "step": 720,
+        "data": 0.000984060581883071,
+        "initial": 0.00017764339820115847,
+        "physics": 0.006338273204793875,
+        "total": 0.007499977184878104,
+        "b": 0.09554451381050832,
+        "c": 0.011376953037573145
+      },
+      {
+        "step": 726,
+        "data": 0.001008486605839661,
+        "initial": 9.264542970792995e-06,
+        "physics": 0.006338181900938567,
+        "total": 0.007355933049749021,
+        "b": 0.09478483386484561,
+        "c": 0.01129404507999868
+      },
+      {
+        "step": 732,
+        "data": 0.0009865326640475728,
+        "initial": 5.7274794567682565e-05,
+        "physics": 0.006194327069394624,
+        "total": 0.007238134528009879,
+        "b": 0.09403963051705272,
+        "c": 0.011212779609387269
+      },
+      {
+        "step": 738,
+        "data": 0.0009873022581865564,
+        "initial": 4.014741020494933e-05,
+        "physics": 0.006167071337392448,
+        "total": 0.007194521005783954,
+        "b": 0.09330789194211059,
+        "c": 0.01113298410072951
+      },
+      {
+        "step": 744,
+        "data": 0.0009868480093868856,
+        "initial": 1.8164499361084998e-05,
+        "physics": 0.00618404227729768,
+        "total": 0.007189054786045651,
+        "b": 0.09258860047007163,
+        "c": 0.011054518237427657
+      },
+      {
+        "step": 750,
+        "data": 0.0009759877455810674,
+        "initial": 6.89294302325517e-05,
+        "physics": 0.006134356702797503,
+        "total": 0.007179273878611122,
+        "b": 0.09188122053512995,
+        "c": 0.010977355839772602
+      },
+      {
+        "step": 756,
+        "data": 0.0009807205863445456,
+        "initial": 1.786231215527564e-05,
+        "physics": 0.006153140276730457,
+        "total": 0.007151723175230278,
+        "b": 0.09118514551957894,
+        "c": 0.010901346342251346
+      },
+      {
+        "step": 762,
+        "data": 0.000972121577584639,
+        "initial": 4.2068913961583015e-05,
+        "physics": 0.006108017063657326,
+        "total": 0.007122207555203548,
+        "b": 0.09050011603288152,
+        "c": 0.01082652517175564
+      },
+      {
+        "step": 768,
+        "data": 0.0009716411099492836,
+        "initial": 3.670768375468491e-05,
+        "physics": 0.00609771391791245,
+        "total": 0.007106062711616418,
+        "b": 0.08982587953363412,
+        "c": 0.010752838177680562
+      },
+      {
+        "step": 774,
+        "data": 0.0009682434475329857,
+        "initial": 3.0717277987758515e-05,
+        "physics": 0.0060880723019406694,
+        "total": 0.007087033027461414,
+        "b": 0.08916220681382102,
+        "c": 0.010680259964675773
+      },
+      {
+        "step": 780,
+        "data": 0.0009669370625316381,
+        "initial": 2.8213145111566517e-05,
+        "physics": 0.006073810414009147,
+        "total": 0.007068960621652352,
+        "b": 0.08850897835021485,
+        "c": 0.010608806371060691
+      },
+      {
+        "step": 786,
+        "data": 0.0009635714704776259,
+        "initial": 3.5706483562938464e-05,
+        "physics": 0.00605240614679291,
+        "total": 0.007051684100833474,
+        "b": 0.0878660163716537,
+        "c": 0.010538459739452522
+      },
+      {
+        "step": 792,
+        "data": 0.000961086219842615,
+        "initial": 3.823427047487134e-05,
+        "physics": 0.006036747703832725,
+        "total": 0.007036068194150211,
+        "b": 0.08723314726100112,
+        "c": 0.010469202039749987
+      },
+      {
+        "step": 798,
+        "data": 0.0009594301474833617,
+        "initial": 3.6812973930299065e-05,
+        "physics": 0.006023969064189842,
+        "total": 0.007020212185603503,
+        "b": 0.08661019608789605,
+        "c": 0.010401020110813895
+      },
+      {
+        "step": 804,
+        "data": 0.0009565606248229087,
+        "initial": 4.1959063360402776e-05,
+        "physics": 0.006007453414823602,
+        "total": 0.007005973103006913,
+        "b": 0.08599696139650538,
+        "c": 0.010333897519787218
+      },
+      {
+        "step": 810,
+        "data": 0.0009535492449203498,
+        "initial": 5.706655997047666e-05,
+        "physics": 0.005995979318951722,
+        "total": 0.007006595123842548,
+        "b": 0.08539324416127976,
+        "c": 0.010267818367726647
+      },
+      {
+        "step": 816,
+        "data": 0.0009479387600160036,
+        "initial": 0.0001608886581053346,
+        "physics": 0.006103510924798454,
+        "total": 0.007212338342919793,
+        "b": 0.08479885392336836,
+        "c": 0.010202777141938534
+      },
+      {
+        "step": 822,
+        "data": 0.0009404133591047738,
+        "initial": 0.0012539018679746778,
+        "physics": 0.00832601947261855,
+        "total": 0.010520334699698002,
+        "b": 0.08421368660085102,
+        "c": 0.010138826366255462
+      },
+      {
+        "step": 828,
+        "data": 0.0009391737562351175,
+        "initial": 0.000449195617297893,
+        "physics": 0.006374740370922161,
+        "total": 0.007763109744455172,
+        "b": 0.08363763516643681,
+        "c": 0.010075820288290679
+      },
+      {
+        "step": 834,
+        "data": 0.0009752878200517985,
+        "initial": 0.00014151121395339502,
+        "physics": 0.006536856159013964,
+        "total": 0.007653655193019158,
+        "b": 0.08307231506158741,
+        "c": 0.010014105553880845
+      },
+      {
+        "step": 840,
+        "data": 0.0009432248393118016,
+        "initial": 0.00021348711546433137,
+        "physics": 0.006037665194581147,
+        "total": 0.00719437714935728,
+        "b": 0.08251846133671208,
+        "c": 0.009954070204949147
+      },
+      {
+        "step": 846,
+        "data": 0.0009611407072368071,
+        "initial": 1.3107989535336155e-05,
+        "physics": 0.0059945814750894675,
+        "total": 0.0069688301718616105,
+        "b": 0.0819746993623705,
+        "c": 0.009895118899948124
+      },
+      {
+        "step": 852,
+        "data": 0.0009476202637353621,
+        "initial": 5.0614795225482856e-05,
+        "physics": 0.005898668994455361,
+        "total": 0.006896904053416206,
+        "b": 0.08143980999613495,
+        "c": 0.009837207212114257
+      },
+      {
+        "step": 858,
+        "data": 0.0009472562103617348,
+        "initial": 3.0614022515680904e-05,
+        "physics": 0.0058966261976367155,
+        "total": 0.006874496430514131,
+        "b": 0.08091268200653262,
+        "c": 0.00978008555545644
+      },
+      {
+        "step": 864,
+        "data": 0.0009434824724455075,
+        "initial": 3.156052305773226e-05,
+        "physics": 0.005884836382655009,
+        "total": 0.006859879378158249,
+        "b": 0.08039245758439642,
+        "c": 0.00972366956893839
+      },
+      {
+        "step": 870,
+        "data": 0.0009404017061210823,
+        "initial": 3.190145425198932e-05,
+        "physics": 0.005873572003373474,
+        "total": 0.006845875163746545,
+        "b": 0.07987863972339941,
+        "c": 0.009667899371778307
+      },
+      {
+        "step": 876,
+        "data": 0.0009376509129918648,
+        "initial": 3.8073177656042566e-05,
+        "physics": 0.005857912583642039,
+        "total": 0.0068336366742899465,
+        "b": 0.07937091364179079,
+        "c": 0.009612729681483955
+      },
+      {
+        "step": 882,
+        "data": 0.0009369718210112526,
+        "initial": 2.4700290615274254e-05,
+        "physics": 0.005861433696336689,
+        "total": 0.006823105807963216,
+        "b": 0.07886906931195818,
+        "c": 0.009558124673366671
+      },
+      {
+        "step": 888,
+        "data": 0.0009325250272691837,
+        "initial": 4.6307827564542124e-05,
+        "physics": 0.005832884330097816,
+        "total": 0.006811717184931542,
+        "b": 0.07837309890792792,
+        "c": 0.009504114017641157
+      },
+      {
+        "step": 894,
+        "data": 0.0009332308638291929,
+        "initial": 2.334399946797878e-05,
+        "physics": 0.00584020617231451,
+        "total": 0.006796781035611681,
+        "b": 0.07788294076137281,
+        "c": 0.009450660529846429
+      },
+      {
+        "step": 900,
+        "data": 0.0009291933394272748,
+        "initial": 3.9578456688868464e-05,
+        "physics": 0.005810997978453193,
+        "total": 0.0067797697745693355,
+        "b": 0.07739867699198553,
+        "c": 0.009397820218217154
+      },
+      {
+        "step": 906,
+        "data": 0.0009290481885441071,
+        "initial": 3.232312347395002e-05,
+        "physics": 0.005803894461655821,
+        "total": 0.006765265773673878,
+        "b": 0.07692031789733203,
+        "c": 0.00934558360370478
+      },
+      {
+        "step": 912,
+        "data": 0.000927727249985562,
+        "initial": 2.9029834602412635e-05,
+        "physics": 0.005795817721361148,
+        "total": 0.0067525748059491224,
+        "b": 0.07644788128135827,
+        "c": 0.009293968513331932
+      },
+      {
+        "step": 918,
+        "data": 0.0009255278190537197,
+        "initial": 3.494129486125322e-05,
+        "physics": 0.005778454994698849,
+        "total": 0.006738924108613822,
+        "b": 0.07598136567580539,
+        "c": 0.009242986094319857
+      },
+      {
+        "step": 924,
+        "data": 0.0009245678474165543,
+        "initial": 3.3813822540824226e-05,
+        "physics": 0.005767522052114575,
+        "total": 0.006725903722071954,
+        "b": 0.07552071125978464,
+        "c": 0.009192628222044365
+      },
+      {
+        "step": 930,
+        "data": 0.0009235241039211265,
+        "initial": 3.131310162627805e-05,
+        "physics": 0.005757996998997978,
+        "total": 0.006712834204545382,
+        "b": 0.07506584184765228,
+        "c": 0.009142890496759823
+      },
+      {
+        "step": 936,
+        "data": 0.0009220150688608537,
+        "initial": 3.1483725399871664e-05,
+        "physics": 0.005746373954202506,
+        "total": 0.0066998727484632314,
+        "b": 0.07461667600736115,
+        "c": 0.009093767922405164
+      },
+      {
+        "step": 942,
+        "data": 0.000920452724895271,
+        "initial": 3.223285377823518e-05,
+        "physics": 0.005734432331585742,
+        "total": 0.0066871179102592476,
+        "b": 0.07417312022712853,
+        "c": 0.009045251650689642
+      },
+      {
+        "step": 948,
+        "data": 0.0009189939550984947,
+        "initial": 3.235606299686098e-05,
+        "physics": 0.005723238399538302,
+        "total": 0.006674588417633657,
+        "b": 0.07373507570684272,
+        "c": 0.008997331947217625
+      },
+      {
+        "step": 954,
+        "data": 0.0009174782608035703,
+        "initial": 3.16904627363531e-05,
+        "physics": 0.005714167771538184,
+        "total": 0.006663336495078108,
+        "b": 0.07330243912565762,
+        "c": 0.008949997939196075
+      },
+      {
+        "step": 960,
+        "data": 0.0009155093571651191,
+        "initial": 2.9211945518854667e-05,
+        "physics": 0.005722332697042993,
+        "total": 0.006667053999726967,
+        "b": 0.0728751014523318,
+        "c": 0.008903236328148077
+      },
+      {
+        "step": 966,
+        "data": 0.0009125616286944245,
+        "initial": 2.617874211221954e-05,
+        "physics": 0.005987574240847958,
+        "total": 0.006926314611654601,
+        "b": 0.07245293363401518,
+        "c": 0.00885702452590206
+      },
+      {
+        "step": 972,
+        "data": 0.0009269092146094349,
+        "initial": 0.00022997808501541275,
+        "physics": 0.008194554468338165,
+        "total": 0.009351441767963013,
+        "b": 0.07203574208807594,
+        "c": 0.008811323806430023
+      },
+      {
+        "step": 978,
+        "data": 0.001008853292865349,
+        "initial": 0.0015609909685829404,
+        "physics": 0.010102905131432782,
+        "total": 0.012672749392881072,
+        "b": 0.07162413280260584,
+        "c": 0.008766321883538073
+      },
+      {
+        "step": 984,
+        "data": 0.0008835737069007095,
+        "initial": 0.0010349435999570198,
+        "physics": 0.007131276898394831,
+        "total": 0.009049794205252561,
+        "b": 0.07121956710165714,
+        "c": 0.008722303848602585
+      },
+      {
+        "step": 990,
+        "data": 0.0009455349304734927,
+        "initial": 0.00013449046833729808,
+        "physics": 0.006254962415002525,
+        "total": 0.007334987813813316,
+        "b": 0.07082184809824368,
+        "c": 0.008678970649614643
+      },
+      {
+        "step": 996,
+        "data": 0.0009170477935225135,
+        "initial": 0.00013804669138211997,
+        "physics": 0.0057697105798486005,
+        "total": 0.006824805064753234,
+        "b": 0.07043082232210185,
+        "c": 0.00863671179884229
+      },
+      {
+        "step": 1000,
+        "data": 0.0009157843296324866,
+        "initial": 6.664283866492966e-05,
+        "physics": 0.005630480859901873,
+        "total": 0.006612908028199289,
+        "b": 0.07017318429220731,
+        "c": 0.00860885798594953
+      }
+    ]
+  },
+  "versions": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "scope": "Within-record held-out angle reconstruction (sparse/gap) or tail extrapolation with physics collocation over known time domain. Not independent-record generalization. No measured targets generated."
+}

@@ -1,0 +1,3 @@
+model,status,train_steps,batch,physics_collocation_evaluations,max_relative_l2_percent,median_relative_l2_percent,weights
+oscillator,ok,1500,2048,3072000,0.23893344829414168,0.009094352752876882,weights/oscillator.pt
+plate2d,ok,2200,768,1689600,2.216072357154702,0.5749066341219062,weights/plate2d.pt

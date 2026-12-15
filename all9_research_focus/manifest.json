@@ -1,0 +1,42 @@
+{
+  "created_utc": "2026-12-11T12:20:54.793439+00:00",
+  "project": "PINN_LAB_Research_v6",
+  "mode": "research",
+  "seed": 20261211,
+  "pytorch_version": "2.15.0",
+  "python": "3.12.15",
+  "training_data_kind": "physics residual collocation points (NOT experimentally measured sensor samples)",
+  "models": {
+    "oscillator": {
+      "status": "ok",
+      "weights": "weights/oscillator.pt",
+      "kind": "hybrid parametric physics-informed state evolution",
+      "train_steps": 1500,
+      "batch": 2048,
+      "physics_collocation_evaluations": 3072000,
+      "heldout_scenarios": 160,
+      "median_relative_l2_percent": 0.009094352752876882,
+      "max_relative_l2_percent": 0.23893344829414168,
+      "default_relative_l2_percent": 0.0785288348711336,
+      "physics_residual_mse_validation": 0.0014665572671219707,
+      "train_seconds": 2.702021249999234,
+      "validation_csv": "oscillator_validation.csv",
+      "elapsed_total_seconds": 4.413
+    },
+    "plate2d": {
+      "status": "ok",
+      "weights": "weights/plate2d.pt",
+      "kind": "direct 2D thermal PDE PINN",
+      "train_steps": 2200,
+      "batch": 768,
+      "physics_collocation_evaluations": 1689600,
+      "heldout_parameter_values": 5,
+      "median_relative_l2_percent": 0.5749066341219062,
+      "max_relative_l2_percent": 2.216072357154702,
+      "physics_residual_mse_validation": 0.0005980844143778086,
+      "train_seconds": 8.808017832998303,
+      "validation_csv": "plate2d_validation.csv",
+      "elapsed_total_seconds": 8.825
+    }
+  }
+}

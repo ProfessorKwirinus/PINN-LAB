@@ -1,0 +1,25 @@
+{
+  "settings": {
+    "seconds": 6,
+    "fraction": 0.2,
+    "epochs": 1000,
+    "weight": 1.0,
+    "lr": 0.002,
+    "collocation": 256
+  },
+  "seeds": [
+    17,
+    29,
+    41
+  ],
+  "modes": [
+    "gap",
+    "sparse",
+    "tail"
+  ],
+  "attempts": [
+    1,
+    3
+  ],
+  "scope": "two recordings, within-record holdout; not independent transfer; exploratory replication, not population proof"
+}

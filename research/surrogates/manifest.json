@@ -1,0 +1,90 @@
+{
+  "projectile": {
+    "training_points": 1331200,
+    "seed": 42,
+    "training_seconds": 3.9877909349997935,
+    "default_l2_percent": 0.0033585260567518082,
+    "holdout_count": 144,
+    "median_l2_percent": 0.0054127279933542044,
+    "max_l2_percent": 0.11677503833290091,
+    "critical_max_percent": 0.04798681858115116,
+    "inference_ms": 13.081371000225772
+  },
+  "oscillator": {
+    "training_points": 10240000,
+    "seed": 42,
+    "training_seconds": 26.581127372000083,
+    "default_l2_percent": 0.0076072081181640565,
+    "holdout_count": 160,
+    "median_l2_percent": 0.007595385236495739,
+    "max_l2_percent": 0.07300520489628874,
+    "critical_max_percent": 0.07300520489628874,
+    "inference_ms": 15.536035000877746
+  },
+  "pendulum": {
+    "training_points": 10240000,
+    "seed": 42,
+    "training_seconds": 24.21695609499966,
+    "default_l2_percent": 0.006459401411549329,
+    "holdout_count": 144,
+    "median_l2_percent": 0.00808618870176816,
+    "max_l2_percent": 0.09886863144492576,
+    "critical_max_percent": 0.09886863144492576,
+    "inference_ms": 23.090260000572016
+  },
+  "heat": {
+    "training_points": 1331200,
+    "seed": 42,
+    "training_seconds": 1.683922593999796,
+    "default_l2_percent": 0.0026257960860941966,
+    "holdout_count": 144,
+    "median_l2_percent": 0.0032819643993343616,
+    "max_l2_percent": 0.034063959066532284,
+    "critical_max_percent": 0.034063959066532284,
+    "inference_ms": 8.196038999813027
+  },
+  "drag": {
+    "training_points": 9216000,
+    "seed": 42,
+    "training_seconds": 18.518108182000105,
+    "default_l2_percent": 0.003654416832702626,
+    "holdout_count": 160,
+    "median_l2_percent": 0.001947020691769007,
+    "max_l2_percent": 0.006376734043402289,
+    "critical_max_percent": 0.006376734043402289,
+    "inference_ms": 17.905611000060162
+  },
+  "circuit": {
+    "training_points": 1331200,
+    "seed": 42,
+    "training_seconds": 1.860227302000112,
+    "default_l2_percent": 0.005347450708341202,
+    "holdout_count": 160,
+    "median_l2_percent": 0.004061649912732536,
+    "max_l2_percent": 0.04458128416238329,
+    "critical_max_percent": 0.04458128416238329,
+    "inference_ms": 9.750973999871348
+  },
+  "wave": {
+    "training_points": 10240000,
+    "seed": 42,
+    "training_seconds": 24.565057370999966,
+    "default_l2_percent": 0.0007597084581811952,
+    "holdout_count": 136,
+    "median_l2_percent": 0.0005284610350191553,
+    "max_l2_percent": 0.00951067778826171,
+    "critical_max_percent": 0.00951067778826171,
+    "inference_ms": 12.44152999970538
+  },
+  "orbit": {
+    "training_points": 10240000,
+    "seed": 42,
+    "training_seconds": 43.65078211199943,
+    "default_l2_percent": 0.0020138091304682817,
+    "holdout_count": 144,
+    "median_l2_percent": 0.001529398569195713,
+    "max_l2_percent": 0.09108322398562153,
+    "critical_max_percent": 0.09108322398562153,
+    "inference_ms": 69.84316699981719
+  }
+}

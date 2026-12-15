@@ -1,0 +1,7 @@
+Scientific Workspace update — 15.12.2026
+
+Existing Python regression during implementation: 110 passed in 33.70s.
+New dedicated scientific tests during implementation: 16 passed in 9.19s.
+Final combined rerun after removing comments: interrupted by environment time limit; not certified as 126 passed on the packaged revision.
+Nine synthetic-control model experiments completed; see SCIENTIFIC_CONTROL_RESULTS.txt. Not nine laboratory datasets.
+Native Godot compilation and visual acceptance of this update: NOT RUN. Godot unavailable in this environment. Previous Mac QA applies only to the previous version.

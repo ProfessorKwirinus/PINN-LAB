@@ -1,0 +1,23 @@
+{
+  "plate_cases": 21,
+  "plate_median_l2_percent": 0.5200636576328606,
+  "plate_max_l2_percent": 1.9229934679620295,
+  "inverse_cases": 48,
+  "inverse_by_noise": [
+    {
+      "noise": 0.0,
+      "median_error_percent": 0.007985609585122443,
+      "max_error_percent": 0.0401120406547939
+    },
+    {
+      "noise": 0.01,
+      "median_error_percent": 0.1849737260236073,
+      "max_error_percent": 0.9298231323119356
+    },
+    {
+      "noise": 0.05,
+      "median_error_percent": 0.9370072811136485,
+      "max_error_percent": 4.89917451858806
+    }
+  ]
+}

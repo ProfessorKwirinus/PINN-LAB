@@ -1,0 +1,4 @@
+Source: https://github.com/nathan-albin/mass-spring-neural-ode (data.csv)
+First 601 of 1494 original observations, normalized decimal formatting. No simulated measurements added.
+Albin N., Bennett A. G., Chand A., Machine Learning for Modeling in an Elementary Differential Equations Class, CODEE Journal (2026), https://doi.org/10.5642/codee.QKJJ1808.
+Upstream repository license: MIT, copyright (c) 2024 Nathan Albin. See LICENSE-MIT.txt.

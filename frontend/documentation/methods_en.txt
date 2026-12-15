@@ -1,0 +1,49 @@
+[font_size=23][b]PINN LAB • physical models and methodology[/b][/font_size]
+[b]Objective.[/b] Establish when a physics-informed model is useful for recovering parameters and states from limited observations. PINN is not assumed to be universally superior.
+
+[b]1. Suspension (one degree of freedom) [F1, F2][/b]
+m x″ + c x′ + kx = 0; x(0)=A, x′(0)=0.
+m: mass (kg); c: damping (kg/s); k: stiffness (N/m); x: displacement (m). Free oscillation, no road excitation. When m, c and k are all unknown, displacement identifies only c/m and k/m. One independent mass or stiffness value is required.
+
+[b]2. Heat rod [F2, F3][/b]
+∂T/∂t = α ∂²T/∂x²; L=0.03 m.
+T(0,t)=T(L,t)=T₀; T(x,0)=T₀+A sin(πx/L).
+T(x,t)=T₀+A exp(−απ²t/L²) sin(πx/L).
+Rod diffusivity is entered in units of 10⁻⁴ m²/s. We estimate α, and for custom data also unknown A and T₀. Initial field shape and boundary conditions remain modelling assumptions.
+
+[b]3. Plate [F2, F3][/b]
+Tₜ = α(Tₓₓ+Tᵧᵧ); x,y,t ∈ [0,1].
+T=T₀+A u, u=sin(πx)sin(πy)e^(−2π²αt)+0.35sin(2πx)sin(πy)e^(−5π²αt).
+Normalized coordinates and time, dimensionless α; zero excess temperature on the boundary. The two spatial modes define a control problem, not arbitrary heating. Reconstructing a field does not independently measure each point.
+
+[b]4. Laboratory pendulum [F8, D1][/b]
+θ″+(g/L)sinθ+bθ′+d|θ′|θ′=0. The code names coefficient d as c.
+b: linear damping; d: quadratic damping. Angle and angular velocity are measured by a PASCO sensor. Two embedded recording excerpts; further series are available through the data repository. Small-angle approximation sinθ≈θ is a control.
+
+[b]5. Forward problems [F2–F8][/b]
+Projectile: x″=0, y″=−g; impacts use a discrete restitution law. Ideal pendulum: θ″+(g/L)sinθ=0. Parachute: mv′=mg−bv|v|. RC circuit: RC V′=Vₛ−V. String: uₜₜ=c²uₓₓ, one mode. Orbit: r″=−μr/|r|³. These are numerical controls, not laboratory evidence.
+
+[b]6. Algorithms [M1, M2][/b]
+Suspension and rod use a pretrained physics-constrained flow scheme with a neural correction. The plate uses a direct parameterized PINN. The laboratory pendulum network optimizes observation, initial-condition and physical residual losses. For custom observations, neural and classical methods use the same bounded optimizer and two initial guesses. Every fourth observation is held out. The nominal formula uses typical coefficients without calibration; it is a weaker control. Calibrated physics is the strong control.
+RMSE = sqrt(Σ(yᵢ−ŷᵢ)²/n). Relative advantage = 100(classical RMSE − PINN RMSE)/classical RMSE. Parameter identification timings exclude prior training. A positive percentage is not statistical significance. Without known truth, parameter error is not available: report holdout measurement error and identifiability diagnostics.
+
+[b]Formula and methodology sources[/b]
+[F1] OpenStax, University Physics, vol. 1, §15.4–15.5 (mechanical equations); vol. 2, §10.5 (RC). https://openstax.org/books/university-physics-volume-1/pages/15-5-damped-oscillations
+[F2] Boyce, DiPrima, Meade. Elementary Differential Equations and Boundary Value Problems, 12th ed., Wiley, 2022, ISBN 9781119820512. Chapters 3, 10; §10.5.
+[F3] Trench, Elementary Differential Equations with Boundary Value Problems, §12.1. https://math.libretexts.org/Bookshelves/Differential_Equations/Elementary_Differential_Equations_with_Boundary_Value_Problems_(Trench)/12%3A_Fourier_Solutions_of_Partial_Differential_Equations/12.01%3A_The_Heat_Equation
+[M1] Wang S., Sankaran S., Wang H., Perdikaris P. An Expert’s Guide to Training Physics-informed Neural Networks, 2023. arXiv:2308.08468.
+[M2] Grossmann T. G. et al. Can physics-informed neural networks beat the finite element method? IMA J. Appl. Math., 2024, 89(1), 143–174. DOI 10.1093/imamat/hxae011.
+[D1] Xu E. et al. Damped Pendulum Dataset, William & Mary laboratory recordings. https://github.com/EnzeXu/Damped_Pendulum_Dataset
+
+[F4] OpenStax, vol. 1, §4.3. https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion
+[F5] OpenStax, vol. 1, §6.4. https://openstax.org/books/university-physics-volume-1/pages/6-4-drag-force-and-terminal-speed
+[F6] OpenStax, vol. 1, §13.1. https://openstax.org/books/university-physics-volume-1/pages/13-1-newtons-law-of-universal-gravitation
+[F7] OpenStax, vol. 2, §10.5. https://openstax.org/books/university-physics-volume-2/pages/10-5-rc-circuits
+[F8] OpenStax, vol. 1, §15.4. https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums
+
+[b]7. Spring oscillator, laboratory observations [D2][/b]
+m x″ + c x′ + d|x′|x′ + k(x−x_eq)=0. Known mass 0.545 kg; stiffness k (N/m), linear damping c (kg/s), quadratic drag d (kg/m) and equilibrium x_eq (m) are fitted. 601 of 1494 published observations. PINN uses frequency features and a residual penalty; a data-only network has the same architecture and observations without the penalty. Calibrated linear and nonlinear models fit the same visible points. True coefficients are unavailable; evaluation uses held-out observations. Three splits of one recording are not independent experiments. The source authors use a neural ODE; the application's PINN experiment is independent.
+[D2] Albin N., Bennett A. G., Chand A. Machine Learning for Modeling in an Elementary Differential Equations Class. CODEE Journal 20(2), 2026. DOI 10.5642/codee.QKJJ1808. https://github.com/nathan-albin/mass-spring-neural-ode
+
+[b]8. Numerical verification: convergence[/b]
+RK4: refine the internal step on an unchanged output grid; compare normalized L2 error and internal step count. FTCS: refine the spatial plate grid, keeping αΔt/Δx²≤0.24; compare the final frame and interior cell updates. The analytic plate formula is identical to the reference by construction. Compare hybrid PINN with Taylor without correction, RK4, RK45 and an analytic solution where available. This separates the neural correction contribution from conventional integration.

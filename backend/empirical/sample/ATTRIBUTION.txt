@@ -1,0 +1,10 @@
+Source: EnzeXu/Damped_Pendulum_Dataset, https://github.com/EnzeXu/Damped_Pendulum_Dataset
+Experimental data collected at the Physics Department of William & Mary; authors listed by the repository: Enze Xu, Toon Tran, Hongjue Zhao, Yuchen Wang, Mengdi Huai, Huajie Shao.
+Original file: cleaned_data/len1_cond1_1.csv; Git blob SHA 0c5df15bb1f266e4002f648fed8920c75177c9a5.
+This excerpt contains original header and first 601 data rows (0.00–6.00 s), reconstructed losslessly from source numeric rows, including negative zero and is_peak. It is a subset, not a new measurement and not the full recording. Original source license: Apache-2.0.
+Cite the dataset and associated paper as requested by the authors: https://openreview.net/forum?id=xvQYvYEGhj (publication status not independently verified here).
+
+Second recording excerpt: len1_cond1_3_first_601.csv (first 601 rows of cleaned_data/len1_cond1_3.csv).
+Source Git blob 8d588ff89a3807484e85d4ce29005bfbdeb8e4c2.
+Transport checksum FNV-1a of row text 85ef8460; local SHA-256 8eb1af8af7337cda218427d356b5dac8521eb1973cd309ad2e0a5cdd608c3e8c.
+Same data format and license as first excerpt. No artificial observations added.
